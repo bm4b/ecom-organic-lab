@@ -1,0 +1,30 @@
+# OS & Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+
+# Environment & secrets
+.env
+.env.*
+.dev.vars
+*.log
+
+# Dependencies & Cloudflare builds
+node_modules/
+.wrangler/
+dist/
+build/
+.next/
+out/
+.open-next/
+
+# Large rendered media
+*.mp4
+*.mov
+*.MOV
+*.mkv
+*.wav
+*.mp3
+*.m4a

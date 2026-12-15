@@ -1,0 +1,10 @@
+{
+  "name": "video-design",
+  "displayName": "Video Design & Production Suite",
+  "description": "End-to-end programmatic video design suite: Remotion React code-based editing, HyperFrames motion graphics & 3D, FFmpeg CLI processing, Whisper AI captions, yt-dlp reference analysis, VoiceStudio local voice cloning, and SkillSpector security auditing.",
+  "suggestedPrompts": [
+    "Build a Remotion composition for a vertical 9:16 contractor VSL hook",
+    "Generate timestamped Whisper subtitles and sync them with FFmpeg",
+    "Set up a local VoiceStudio TTS workflow for voiceover generation"
+  ]
+}

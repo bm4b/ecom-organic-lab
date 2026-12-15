@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "path": "~/.gemini/skill-vault",
+      "include_only": [
+        "story-loop-narrative",
+        "copywrite",
+        "brand",
+        "design",
+        "banner-design",
+        "design-system",
+        "ui-styling",
+        "ui-ux-pro-max",
+        "mobile-native",
+        "apple-design",
+        "emil-design-eng",
+        "animate",
+        "logo-animation",
+        "motion-background",
+        "break-ui",
+        "explainer-video",
+        "whiteboard-animation",
+        "remotion-video",
+        "edit-timeline-studio",
+        "motion-art-direction",
+        "beat-sync-editing",
+        "shot-composition",
+        "color-motion",
+        "cue-to-animation",
+        "voice-isolation",
+        "find-skills"
+      ]
+    },
+    {
+      "path": "/Users/b.mabiala/.gemini/antigravity/scratch/ad-intel-hub/.agents/skills",
+      "include_only": [
+        "agent-reach",
+        "customer-research",
+        "competitor-profiling",
+        "competitors",
+        "reverse-engineer-marketing",
+        "product-marketing",
+        "marketing-ideas",
+        "marketing-psychology",
+        "offers",
+        "pricing",
+        "copywriting",
+        "copy-editing",
+        "cro",
+        "site-architecture",
+        "popups",
+        "paywalls",
+        "launch",
+        "analytics",
+        "conversion-tracking",
+        "ai-seo",
+        "seo-audit",
+        "social",
+        "content-strategy",
+        "video",
+        "image",
+        "ad-creative",
+        "influencer-marketing"
+      ]
+    }
+  ]
+}

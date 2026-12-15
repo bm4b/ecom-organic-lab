@@ -1,0 +1,10 @@
+{
+  "name": "web-design",
+  "displayName": "Web Design & UI Polish",
+  "description": "Unified web design suite: comprehensive interface review, mobile-from-desktop responsive optimization, accessibility, and high-conversion UI polish.",
+  "suggestedPrompts": [
+    "Audit this page for mobile responsive rhythm and touch targets",
+    "Review typography, spacing hierarchy, and contrast across this interface",
+    "Refactor this desktop section into a mobile-first 390px baseline layout"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": "~/.gemini/plugin-vault",
+      "include_only": [
+        "video-design",
+        "web-design"
+      ]
+    }
+  ]
+}
