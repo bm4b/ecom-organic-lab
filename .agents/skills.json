@@ -32,7 +32,7 @@
       ]
     },
     {
-      "path": "/Users/b.mabiala/.gemini/antigravity/scratch/ad-intel-hub/.agents/skills",
+      "path": "~/Projects/ad-intel-hub/.agents/skills",
       "include_only": [
         "agent-reach",
         "customer-research",
